@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "veritas-kanban" do
-  version "6.3.0"
-  sha256 "c636faf8c3d9dfa53424027842173e06d245f510a8778689d6955e2126971874"
+  version "6.4.0"
+  sha256 "8f0424196d70467787d53525780735b481e6f37ddee0658a279f6b8929b3c181"
 
   url "https://github.com/BradGroux/veritas-kanban/releases/download/v#{version}/Veritas-Kanban-#{version}-mac-arm64.zip"
   name "Veritas Kanban"
