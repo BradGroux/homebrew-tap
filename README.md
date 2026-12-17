@@ -50,7 +50,7 @@ brew install --cask bradgroux/tap/presentationmeld
 
 PresentationMeld is a borderless macOS presenter for local HTML slide decks. The signed and notarized app supports Apple silicon and Intel Macs running macOS 14 or later. [PresentationMeld documentation](https://github.com/BradGroux/PresentationMeld#readme)
 
-If you installed PresentationMeld from the original `bradgroux/presentationmeld` tap, switch to the shared tap:
+The original `bradgroux/presentationmeld` tap is archived. If you installed PresentationMeld from that tap, switch to the shared tap to receive updates.
 
 ```sh
 brew tap bradgroux/tap
