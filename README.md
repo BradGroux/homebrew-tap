@@ -41,6 +41,23 @@ brew install --cask dm-lessonmeld
 
 `dm-lessonmeld` / Digital Meld LessonMeld is a native, local-first macOS recording suite for curriculum builders.
 
+### PresentationMeld
+
+```sh
+brew tap bradgroux/tap
+brew install --cask bradgroux/tap/presentationmeld
+```
+
+PresentationMeld is a borderless macOS presenter for local HTML slide decks. The signed and notarized app supports Apple silicon and Intel Macs running macOS 14 or later. [PresentationMeld documentation](https://github.com/BradGroux/PresentationMeld#readme)
+
+If you installed PresentationMeld from the original `bradgroux/presentationmeld` tap, switch to the shared tap:
+
+```sh
+brew tap bradgroux/tap
+brew reinstall --cask bradgroux/tap/presentationmeld
+brew untap bradgroux/presentationmeld
+```
+
 ## Uninstall
 
 ```sh
